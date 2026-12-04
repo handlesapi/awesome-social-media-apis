@@ -81,6 +81,7 @@ Hosted services that return public social data in a normalised shape, without yo
 ## Analytics and reference tools
 
 - [Social Blade](https://socialblade.com/) - public statistics and rankings for YouTube, Twitch, Instagram and more.
+- [twtData](https://twtdata.com/) - X (Twitter) follower, following and tweet data exports as CSV (paid), plus free trending-topic pages.
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - command-line downloader for video platforms; check each site's terms before use.
 
 ## License
