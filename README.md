@@ -67,6 +67,7 @@ Hosted services that return public social data in a normalised shape, without yo
 ## MCP and AI assistants
 
 - [Handles API MCP server](https://github.com/handlesapi/mcp) - setup for Claude, Cursor and VS Code against a hosted social data MCP server.
+- [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) - Hosted OAuth MCP server for reviewing tracked social posts and comments from an AI agent.
 - [Model Context Protocol](https://modelcontextprotocol.io/) - the open standard for connecting assistants to tools and data.
 - [MCP reference servers](https://github.com/modelcontextprotocol/servers) - official collection of example and reference servers.
 
