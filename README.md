@@ -69,6 +69,7 @@ Hosted services that return public social data in a normalised shape, without yo
 - [Handles API MCP server](https://github.com/handlesapi/mcp) - setup for Claude, Cursor and VS Code against a hosted social data MCP server.
 - [Model Context Protocol](https://modelcontextprotocol.io/) - the open standard for connecting assistants to tools and data.
 - [MCP reference servers](https://github.com/modelcontextprotocol/servers) - official collection of example and reference servers.
+- [Overdrive Lab Agent](https://github.com/shifteddevlabs/overdrive-lab-agents) - hosted MCP server for drafting, reviewing, scheduling and publishing posts to connected social accounts.
 
 ## Specs and standards
 
