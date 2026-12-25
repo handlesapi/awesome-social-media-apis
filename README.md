@@ -62,6 +62,7 @@ Hosted services that return public social data in a normalised shape, without yo
 - [EnsembleData](https://ensembledata.com/) - API for TikTok, Instagram, YouTube and other platforms.
 - [Handles API](https://handlesapi.com/) - REST and MCP API for public data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn companies; OpenAPI spec and SDKs on [GitHub](https://github.com/handlesapi).
 - [HikerAPI](https://hikerapi.com/) - Instagram data API.
+- [ScraperSocial](https://scrapersocial.com/) - REST API and hosted MCP server for public data from TikTok, Instagram, LinkedIn, X, Facebook, Threads and other platforms; free and paid plans ([pricing](https://scrapersocial.com/pricing/)).
 - [SocialData.tools](https://socialdata.tools/) - X (Twitter) data API.
 
 ## MCP and AI assistants
