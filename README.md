@@ -52,6 +52,7 @@ Open-source wrappers. Each talks to the platform's own API unless stated otherwi
 - [TwitchIO](https://github.com/PythonistaGuild/TwitchIO) - Python library for Twitch chat and the Helix API.
 - [twitter-api-v2](https://github.com/PLhery/node-twitter-api-v2) - TypeScript client for the X API v2.
 - [Twurple](https://github.com/twurple/twurple) - TypeScript libraries for the Twitch API and chat.
+- [Zumpo SDK](https://github.com/Zumpo/zumpo-sdk-ts) - TypeScript client for the Zumpo API that reads post metrics through connected social accounts.
 
 ## Third-party social data APIs
 
